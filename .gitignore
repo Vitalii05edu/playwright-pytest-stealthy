@@ -1,0 +1,6 @@
+.env
+venv/
+files/keys/*
+!files/keys/.gitkeep
+files/passwords/*
+!files/passwords/.gitkeep
